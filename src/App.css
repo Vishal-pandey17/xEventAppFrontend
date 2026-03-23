@@ -1,0 +1,150 @@
+/* App-wide theme (matches the dark UI in the provided screenshots) */
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #0f0f0f;
+  color: #ffffff;
+}
+
+.app-root {
+  min-height: 100vh;
+}
+
+/* Navbar */
+.app-nav {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 10px 16px;
+  border-radius: 10px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+/* Buttons */
+.app-nav button,
+.welcome-page button,
+button[type='submit'],
+button {
+  background: #f2c300;
+  border: none;
+  color: #111;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.app-nav button:hover,
+.welcome-page button:hover,
+button[type='submit']:hover,
+button:hover {
+  filter: brightness(0.95);
+}
+
+button[type='button'] {
+  background: #333;
+  color: #fff;
+}
+
+/* Forms */
+form input,
+input {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+form button,
+.welcome-page button {
+  width: auto;
+}
+
+/* Event cards */
+.event-card {
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 14px;
+  padding: 14px;
+  margin: 10px 0 !important;
+}
+
+/* Page containers */
+.welcome-page,
+.events-page {
+  margin: 18px auto;
+  max-width: 1050px;
+}
+
+.welcome-page {
+  background: #242424;
+  border: 1px solid rgba(242, 195, 0, 0.35);
+  padding: 38px 30px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+.welcome-page h1 {
+  font-size: 44px;
+  font-weight: 800;
+  margin-bottom: 18px;
+  line-height: 1.1;
+}
+
+.accent {
+  color: #f2c300;
+}
+
+.search-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr auto auto;
+  gap: 12px;
+  align-items: center;
+  margin: 18px 0 8px;
+}
+
+.search-row input,
+.search-row select {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+
+.events-grid {
+  margin-top: 14px;
+}
+
+.event-image {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+}
+
+.event-body {
+  padding: 14px 14px 18px;
+}
+
+.event-title {
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.event-location {
+  opacity: 0.9;
+  margin-bottom: 8px;
+}
+
+.event-status {
+  color: #f2c300;
+  font-weight: 700;
+}
+
